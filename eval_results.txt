@@ -1,0 +1,138 @@
+retrieval hit@1: 31/32 = 97%
+retrieval hit@2: 32/32 = 100%
+retrieval hit@4: 32/32 = 100%
+retrieval hit@6: 32/32 = 100%
+retrieval hit@8: 32/32 = 100%
+
+[PASS] retrieved=True How long can a probation period be under the Labour Act?
+  A probation period may be up to six months. (Labour Act 2017, Section 13)
+
+[PASS] retrieved=True What are the maximum normal working hours per day and per week?
+  The Act limits normal working time to **no more than eight (8) hours per day and forty‑eight (48) hours per week** (Labour Act 2017, Section 28).
+
+[FAIL] retrieved=True How much rest must a worker get after five hours of continuous work?
+  A worker must be given a half‑hour rest after five hours of continuous work (Labour Act 2017, Section 28).
+
+[FAIL] retrieved=True What is the maximum overtime a worker can be made to work in a week?
+  The Act permits overtime of no more than four hours per day and a total of twenty‑four hours in any week (Labour Act 2017, Section 30).
+
+[PASS] retrieved=True How much festival allowance is a worker entitled to each year?
+  A worker is entitled to a festival allowance equal to the basic remuneration for one month each year (Labour Act 2017, Section 37).
+
+[PASS] retrieved=True How is home leave earned?
+  Home leave is accrued at a rate of **one day for every twenty days worked**. However, a labour employed by an educational institution or who receives summer or winter leave does not earn home leave, unless that other leave is shorter than the home‑leave entitlement, in which case the labour receives
+
+[PASS] retrieved=True How many days of paid sick leave does a worker get per year?
+  A worker is entitled to **twelve days of paid sick leave each year** (with proportional entitlement if employed for less than a year) (Labour Act 2017, Section 44).
+
+[PASS] retrieved=True When does a worker need a doctor's certificate for sick leave?
+  A worker must provide a doctor’s certificate when the sick leave requested is for more than three consecutive days (Labour Act 2017, Section 44).
+
+[PASS] retrieved=True How many weeks of maternity leave does a female worker get?
+  A female worker is entitled to fourteen weeks of maternity leave (Labour Act 2017, Section 45).
+
+[PASS] retrieved=True How many days of mourning leave is a worker entitled to?
+  A worker is entitled to **thirteen days** of mourning leave (Labour Act 2017, Section 48).
+
+[PASS] retrieved=True What percentage of basic pay is deducted for the provident fund?
+  The Act requires the employer to deduct ten percent of a labour’s basic remuneration and then add a further one‑percent (“cent percent”) to that amount for the provident fund – a total deduction of 11 % of basic pay (Labour Act 2017, Section 52).
+
+[PASS] retrieved=True How much does the employer deposit each month for gratuity?
+  The employer must deduct and deposit each month an amount equal to **8.33 % of the labour’s basic remuneration** for gratuity (Labour Act 2017, Section 53).
+
+[PASS] retrieved=True What is the minimum medical insurance an employer must buy for each worker?
+  The employer must procure an annual medical insurance of **at least 100,000 rupees** for each labour. (Labour Act 2017, Section 54)
+
+[PASS] retrieved=True What is the minimum accident insurance coverage per worker and who pays the premium?
+  The employer must procure accidental insurance of **at least Rs 700,000 per labour** (Labour Act 2017, Section 55(1)).  
+The **entire premium** for this accidental insurance is to be **paid by the employer** (Labour Act 2017, Section 55(2)).
+
+[FAIL] retrieved=True At what age does compulsory retirement happen for regular employees?
+  Compulsory retirement for a regular employee occurs after reaching the age of **fifty‑eight years** (Labour Act 2017, Section 147).
+
+[PASS] retrieved=True How often is the minimum wage fixed?
+  The minimum remuneration (minimum wage) must be fixed **every two years** (Labour Act 2017, Section 106).
+
+[PASS] retrieved=True Does a foreign national need a work permit to work in Nepal?
+  Yes. A foreign citizen must obtain a work permit to work in Nepal, except where the person enjoys diplomatic immunity or is exempt under a treaty or agreement with the Government of Nepal (Labour Act 2017, Section 23(1‑2)). Likewise, no employer may employ a foreign citizen without first obtaining s
+
+[PASS] retrieved=True What can an employer do to a worker who commits sexual harassment at work?
+  An employer may punish the worker, and may even dismiss the worker, if the worker commits sexual harassment (Labour Act 2017, Section 132).
+
+[PASS] retrieved=True How much notice must be given before terminating employment of four weeks to one year?
+  The employer (or labour) must give at least **seven days’ notice** when terminating employment that has lasted **four weeks to one year** (Labour Act 2017, Section 144).
+
+[PASS] retrieved=True Can an employer retrench workers when the business faces financial problems?
+  Yes. An employer may retrench workers when the enterprise faces financial problems in its operation (Labour Act 2017, Section 145).
+
+[PASS] retrieved=True What types of employment does the Labour Act allow?
+  The Act permits an employer to engage a labour under any of the following categories:
+
+- Regular employment  
+- Work‑based employment  
+- Time‑based employment  
+- Casual employment  
+- Part‑time employment  
+
+(Labour Act 2017, Section 10).
+
+[PASS] retrieved=True What rights does a consumer have under the Consumer Protection Act?
+  Under the Consumer Protection Act, a consumer is entitled to:
+
+1. The right to obtain quality goods and services.  
+2. The right of easy access to goods or services.  
+3. The right to choose quality goods or services at a fair competitive price.  
+4. The right to be informed of the price, quantity, 
+
+[PASS] retrieved=True What information must be shown on a product label?
+  The Act requires that a producer affix a label on the goods and that the label contain the following matters (Consumer Protection Act 2018, Section 6):
+
+* **Producer details** – name, address and industry registration number.  
+* **Composition** – mixture/ingredients, quantity and weight (for food, 
+
+[PASS] retrieved=True Within how many days can a dissatisfied buyer return goods to the seller?
+  A dissatisfied buyer may return the goods to the seller within **seven days** of purchase (Consumer Protection Act 2018, Section 14).
+
+[PASS] retrieved=True Who must keep a bill or invoice for goods bought for sale?
+  The importer, the carrier, the hoarder, and the seller are required to keep the producer’s or purchase bill or invoice of the goods bought for sale (Consumer Protection Act 2018, Section 15).
+
+[PASS] retrieved=True What counts as an unfair trade and business activity?
+  Unfair trade and business activity is any act listed in **Section 16** of the Consumer Protection Act 2018.  It includes, for example:
+
+* selling or providing goods or services while lying, concealing, hiding or misleading about their quality, quantity, price, measurement, format or composition (a);
+
+[PASS] retrieved=True Do shops have to display a price list?
+  Yes. Shops (sellers) are required to keep and display a price list that is clearly visible and understandable to the general public (Consumer Protection Act 2018, Section 20(1); Consumer Protection Act 2018, Section 11(c)).
+
+[PASS] retrieved=True How can someone make a complaint about a seller acting against consumer interest?
+  A person who learns that a seller has acted against consumer interest may lodge a complaint — in writing, orally, or by electronic means — to the Central Market Monitoring Committee, the relevant Department, or the Inspection Officer, and must attach any information, proof or evidence in his or her 
+
+[PASS] retrieved=True Can an Inspection Officer impose a fine on the spot during market monitoring?
+  Yes. During market monitoring, an Inspection Officer may impose a fine on the spot. Section 33(5) states that if goods do not meet the prescribed testing list, “the Inspection Officer may immediately impose the fine referred to in Section 39” together with any restriction on sale or distribution (Co
+
+[FAIL] retrieved=True Within how many days can a Consumer Court decision be appealed and to which court?
+  A decision of a Consumer Court may be appealed to the concerned High Court within thirty days of the decision. (Consumer Protection Act 2018, Section 45)
+
+[FAIL] retrieved=True How much reward does an informant get for reporting a consumer offence?
+  An informant is entitled to a reward equal to **10 % of the amount recovered** in the case, but the reward cannot exceed **one million rupees** – whichever amount is lower (Consumer Protection Act 2018, Section 56).
+
+[PASS] retrieved=True Who can claim compensation if a defective product causes harm?
+  The consumer who suffers the injury, a consumer association acting on the consumer’s behalf, or the consumer’s heir (if the consumer is incompetent or has died) may claim compensation. (Consumer Protection Act 2018, Section 50)
+
+[PASS] retrieved=None What is the income tax rate for individuals in Nepal?
+  Not covered in these Acts.
+
+[PASS] retrieved=None How do I register a private limited company in Nepal?
+  Not covered in these Acts.
+
+[PASS] retrieved=None What is the punishment for theft under the Muluki Criminal Code?
+  Not covered in these Acts.
+
+[PASS] retrieved=None What are the requirements to get a Nepali passport?
+  Not covered in these Acts.
+
+[PASS] retrieved=None What is the speed limit on highways in Nepal?
+  Not covered in these Acts.
+
+answer correct (key fact + right section cited): 27/32 = 84%
+out-of-scope correctly refused: 5/5
